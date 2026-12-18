@@ -1,5 +1,10 @@
 # Clinic Appointments - Django REST API
 
+> **Status: proof-of-concept prototype.** This project is an exploratory
+> prototype, not a production-ready backend. The permission layer, test
+> coverage and security hardening are intentionally incomplete — see the
+> "Known rough edges" section below.
+
 REST backend for the same clinic-appointment domain as the companion
 `django-appointments-web` app: patient profiles, doctor profiles
 (LProfil), appointments (Wizyta) and appointment presets, exposed with
