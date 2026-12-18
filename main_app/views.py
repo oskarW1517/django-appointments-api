@@ -66,7 +66,7 @@ def Profils(request):
     
     
 @api_view(['GET', 'PUT', 'DELETE'])
-@permission_classes([IsAuthenticated,profilperm]) 
+@permission_classes([IsAuthenticated, ProfilPermission]) 
 def Profil(request, pk):
     
     if request.method == 'GET':

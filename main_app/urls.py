@@ -1,11 +1,8 @@
-from django.urls import path , include 
-from . import views
 from django.urls import path
-from django.contrib import admin
+
+from . import views
 
 urlpatterns = [
-    path('admin/', admin.site.urls),   
-    
     path('wizyta/', views.Wizytas, name='wizytas'),
     path('wizyta/<str:pk>/', views.Wizyta, name='wizyta'),
 
